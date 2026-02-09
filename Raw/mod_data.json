@@ -1,0 +1,7 @@
+{
+  "BackgroundTexturePath": "BackgroundImage.jpg",
+  "NumOfCardsPerMatch": 3,
+  "NumOfCards": 12,
+  "EnableBlackCardFeature": false,
+  "EnableHintFeature": true
+}

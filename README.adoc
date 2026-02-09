@@ -1,0 +1,4 @@
+# Mod.io Integration Sandbox UE5
+
+Small experimental project where I explore mod.io integration workflows,
+API usage and runtime mod management inside a game project.
